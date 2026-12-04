@@ -162,6 +162,7 @@ Consiste en utilizar un sensor ultrasónico para saber a qué distancia está un
 -digitalWrite(LED1, LOW): apaga el LED si el objeto está a 15 centímetros o más.
 
 ## Práctica 7 - Servomotor
+<img width="650" height="300" alt="image" src="https://github.com/user-attachments/assets/e779b0d1-6cb0-413c-93f5-d7f630c059c7" />
 
 ### ¿En qué consiste?:
 
