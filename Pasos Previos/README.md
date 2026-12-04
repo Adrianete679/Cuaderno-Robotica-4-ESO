@@ -200,7 +200,7 @@ Consiste en modificar la práctica del ultrasonido añadiendo un potenciómetro.
 Aquí estaría el código explicado pero no me ha dado tiempo a hacerlo
 
 ## Reto 4
-<img width="750" height="350" alt="image" src="https://github.com/user-attachments/assets/8a6ceb30-9052-4977-8168-2390520bd67a" />
+<img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/8a6ceb30-9052-4977-8168-2390520bd67a" />
 
 
 ### ¿En qué consiste?:
