@@ -221,18 +221,18 @@ Aquí estaría el código explicado pero no me ha dado tiempo a hacerlo
 ## Reto 4
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/8a6ceb30-9052-4977-8168-2390520bd67a" />
 
-
 ### ¿En qué consiste?:
 Consiste en mover un servomotor de 0 a 180º paso a paso, para ello le vamos sumando +1 hasta llegar a 180, y una vez que llegue hacemos que haga lo contrario, que pase de 180º a 0, y eso lo hacemos restando -1. Una vez que llegue a 0, lo vuelve a repetir.
 
 ### Código explicado:
-- int pos=0:
-  
-- servo.attach(servoPin):
 
-- for (pos=0; pos<=180; pos +=1):
+- int pos = 0: Crea una variable llamada pos para guardar los grados de posición del servomotor.
 
-- servo.write(pos):
+- for (pos=0; pos<=180; pos +=1): Hace que el servomotor vaya aumentando su posición desde 0 hasta 180 grados, avanzando de un grado en un grado.
+
+- servo.write(pos): Ordena al servomotor que se coloque en los grados que tenga guardados en la variable pos.
+
+- for (pos=180; pos>=0; pos -=1): Hace que el servomotor vuelva desde los 180 hasta los 0 grados, disminuyendo un grado cada vez.
 
 ## Reto 5 
 Aquí iría la imagen del montaje y del código, y el vídeo, pero no me ha dado tiempo a hacerlo.
