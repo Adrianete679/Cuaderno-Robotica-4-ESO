@@ -193,6 +193,10 @@ Consiste en utilizar un sensor ultrasónico para saber a qué distancia está un
 
 Adrián Ordóñez Hernández-Dominio Público
 
+[![](https://img.youtube.com/vi/iaQQoBQWfp4/0.jpg)](https://www.youtube.com/watch?v=iaQQoBQWfp4)
+
+Lorenzo Manuel Latorre Martínez-Dominio Público
+
 ## ¿En qué consiste?:
 Consiste en poner el servomotor en posición 0, 90 y 180. Primero se coloca en posición 0º durante 2 segundos, una vez que pasan esos 2 segundo la posición en la que está el servo pasa a 90º y se vuelve a esperar otros 2 segundos en esa posición, despues de que pasen esos 2 segundos de nuevo, la posición pasa a 180º y se vuelve a esperar otros 2 segundos, y ya por último una vez pasado esos dos segundos la posición cambia a 0º y se espera 2 segundo para volver a repetir todo el proceso.
 
