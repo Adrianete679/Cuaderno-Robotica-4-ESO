@@ -3,9 +3,11 @@
 ## Práctica 1 - Encendido alternativo de diodos leds
 <img width="750" height="400" alt="Práctica 1" src="https://github.com/user-attachments/assets/99b01575-6798-4a6f-8c75-387cbbe79724" />
 
+Adrián Ordóñez Hernández-Dominio Público
+
 [![](https://img.youtube.com/vi/2f6OHwZokGQ/0.jpg)](https://www.youtube.com/watch?v=2f6OHwZokGQ)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en encender y apagar dos LED alternativamente. Cuando uno está encendido, el otro está apagado. Cada segundo cambian de estado.
@@ -28,9 +30,11 @@ Consiste en encender y apagar dos LED alternativamente. Cuando uno está encendi
 ## Práctica 2 - Pulsador
 <img width="750" height="400" alt="image" src="https://github.com/user-attachments/assets/20544824-5b60-4e81-85fe-0a64e270d636" />
 
+Adrián Ordóñez Hernández-Dominio Público
+
 [![](https://img.youtube.com/vi/-WE_l8MV6Dg/0.jpg)](https://www.youtube.com/watch?v=-WE_l8MV6Dg)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en utilizar un pulsador para encender y apagar un LED. Cuando pulsamos el botón, se enciende el LED y cuando lo soltamos, se apaga. Además, Arduino muestra en el ordenador si el botón está pulsado o no.
@@ -64,11 +68,16 @@ Consiste en utilizar un pulsador para encender y apagar un LED. Cuando pulsamos 
 
 ## Práctica 3 - Potenciómetro. Mapear
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/e271ff45-8924-4f87-9f34-69d523f1de85" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/b0ff7c84-e040-406f-8333-7ff8874869f9" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 [![](https://img.youtube.com/vi/u_LzLcUyPQk/0.jpg)](https://www.youtube.com/watch?v=u_LzLcUyPQk)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en utilizar un potenciómetro para cambiar un valor girándolo. Arduino lee ese valor y lo muestra en el ordenador. Cuanto más giramos el potenciómetro, más cambia el número que aparece.
@@ -88,11 +97,16 @@ Consiste en utilizar un potenciómetro para cambiar un valor girándolo. Arduino
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/e271ff45-8924-4f87-9f34-69d523f1de85" /> 
 
 (Es la misma foto que la de la práctica anterior porque es el mismo montaje)
+
+Adrián Ordóñez Hernández-Dominio Público
+
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/d6bdf9bb-7462-4cc4-8a5b-28144c832913" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 [![](https://img.youtube.com/vi/FqHJXZcOIXY/0.jpg)](https://www.youtube.com/watch?v=FqHJXZcOIXY)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en cambiar los valores que obtenemos del potenciómetro. En vez de trabajar con números de 0 a 1023, los transformamos para que vayan de 0 a 100. Así resulta más fácil entenderlos.
@@ -106,11 +120,16 @@ Consiste en cambiar los valores que obtenemos del potenciómetro. En vez de trab
 
 ## Práctica 5 - PWM
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/0b2ccd75-7da8-470e-973b-5b857f0ee50d" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
 <img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/12b242d2-30b4-4000-b5ca-c77bb485173f" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 [![](https://img.youtube.com/vi/ZORLppsyEgE/0.jpg)](https://www.youtube.com/watch?v=ZORLppsyEgE)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en controlar el brillo de un LED utilizando un potenciómetro. Al girar el potenciómetro, podemos hacer que el LED brille más o menos.
@@ -126,12 +145,20 @@ Consiste en controlar el brillo de un LED utilizando un potenciómetro. Al girar
 
 ## Práctica 6 - Ultrasonido
 <img width="600" height="250" alt="Imgen de Cerca" src="https://github.com/user-attachments/assets/fa4761f3-ff90-4520-ae9f-ee7bdf58f830" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
 <img width="650" height="300" alt="Codigo 1ºParte" src="https://github.com/user-attachments/assets/dd13b153-efe6-4ea8-a9cc-337847d39a53" />
+
+Adrián Ordóñez Hernández-Dominio Público
+
 <img width="650" height="300" alt="Codigo 2ºParte" src="https://github.com/user-attachments/assets/2bfe9100-4cc3-43e6-bf75-a1ff9217a781" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 [![](https://img.youtube.com/vi/EXzA4VjIh4Y/0.jpg)](https://www.youtube.com/watch?v=EXzA4VjIh4Y)
 
-(Vídeo hecho por mi compañero Lorenzo Manuel Latorre Martínez)
+Lorenzo Manuel Latorre Martínez-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en utilizar un sensor ultrasónico para saber a qué distancia está un objeto. Si el objeto está a menos de 15 centímetros, se enciende un LED. Si está a 15 centímetros o más, el LED se apaga.
@@ -163,6 +190,8 @@ Consiste en utilizar un sensor ultrasónico para saber a qué distancia está un
 
 ## Práctica 7 - Servomotor
 <img width="650" height="300" alt="image" src="https://github.com/user-attachments/assets/e779b0d1-6cb0-413c-93f5-d7f630c059c7" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 ## ¿En qué consiste?:
 Consiste en poner el servomotor en posición 0, 90 y 180. Primero se coloca en posición 0º durante 2 segundos, una vez que pasan esos 2 segundo la posición en la que está el servo pasa a 90º y se vuelve a esperar otros 2 segundos en esa posición, despues de que pasen esos 2 segundos de nuevo, la posición pasa a 180º y se vuelve a esperar otros 2 segundos, y ya por último una vez pasado esos dos segundos la posición cambia a 0º y se espera 2 segundo para volver a repetir todo el proceso.
@@ -220,6 +249,8 @@ Aquí estaría el código explicado pero no me ha dado tiempo a hacerlo
 
 ## Reto 4
 <img width="800" height="350" alt="image" src="https://github.com/user-attachments/assets/8a6ceb30-9052-4977-8168-2390520bd67a" />
+
+Adrián Ordóñez Hernández-Dominio Público
 
 ### ¿En qué consiste?:
 Consiste en mover un servomotor de 0 a 180º paso a paso, para ello le vamos sumando +1 hasta llegar a 180, y una vez que llegue hacemos que haga lo contrario, que pase de 180º a 0, y eso lo hacemos restando -1. Una vez que llegue a 0, lo vuelve a repetir.
