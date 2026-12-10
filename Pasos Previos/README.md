@@ -188,7 +188,7 @@ Consiste en poner el servomotor en posición 0, 90 y 180. Primero se coloca en p
 - servoposicion = 180;: Cambia el valor de la variable para indicar que la posición deseada es de 180 grados.
 
 - servo.write(180);: Ordena al servomotor que gire hasta los 180 grados.
-- 
+  
 # Retos
 
 ## Reto 1
