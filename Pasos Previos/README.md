@@ -169,7 +169,26 @@ Consiste en poner el servomotor en posición 0, 90 y 180. Primero se coloca en p
 
 ### Código explicado:
 
+- #include <Servo.h>: Añade una biblioteca que permite controlar servomotores desde Arduino.
 
+- Servo servo;: Crea un objeto llamado servo para poder controlar el servomotor.
+
+- int servoposicion = 0;: Crea una variable llamada servoposicion para guardar la posición que queremos darle al servomotor.
+
+- servo.attach(servoPin);: Conecta el servomotor al pin indicado anteriormente, en este caso, el pin 3.
+
+- servoposicion = 0;: Establece la posición del servomotor en 0 grados.
+
+- servo.write(0);: Ordena al servomotor que gire hasta la posición de 0 grados.
+
+- servoposicion = 90;: Cambia el valor de la variable para indicar que la posición deseada es de 90 grados.
+
+- servo.write(90);: Manda al servomotor a la posición de 90 grados.
+
+- servoposicion = 180;: Cambia el valor de la variable para indicar que la posición deseada es de 180 grados.
+
+- servo.write(180);: Ordena al servomotor que gire hasta los 180 grados.
+- 
 # Retos
 
 ## Reto 1
